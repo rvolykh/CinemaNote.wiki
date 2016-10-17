@@ -8,3 +8,4 @@
 * jsonDoc (API documentation)
 * liquibase (database source control)
 * lombok (reduce boilerplate code)
+* AngularJS
