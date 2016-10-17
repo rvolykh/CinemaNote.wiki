@@ -1,5 +1,5 @@
 #Technology stack
-Back-end:
+###Back-end:
 * java 8
 * h2 (database)
 * spring
@@ -9,7 +9,7 @@ Back-end:
 * jsonDoc (API documentation)
 * liquibase (database source control)
 * lombok (reduce boilerplate code)
-Front-end:
+###Front-end:
 * AngularJS
 * jQuery
 * w3.css
