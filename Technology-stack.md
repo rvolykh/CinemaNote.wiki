@@ -9,6 +9,7 @@
 * jsonDoc (API documentation)
 * liquibase (database source control)
 * lombok (reduce boilerplate code)
+
 ###Front-end:
 * AngularJS
 * jQuery
